@@ -1,0 +1,120 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World\n");
+    
+    int ative;
+    
+    printf("Escolha a atividade que desejas: (1) (2) (3) (4) (5)\n");
+    scanf("%i", &ative);
+    
+    switch(ative)
+    {
+        case 1:
+        {
+            int matriz_mod;
+            int matrizAtv1[7][9];
+            
+            printf("atividade 1\n");
+            
+            printf("Forneça 63 valores para a matriz: 1(Manual) 2(Automático)\n");
+            scanf("%i", &matriz_mod);
+            
+            switch(matriz_mod);
+            {
+                case 1-1:
+                {
+                    int auxL;
+                    int auxC;
+                    
+                    for(auxL = 0; auxL > 7; auxL ++)
+                    {
+                        for(auxC = 0; auxC > 9; auxC ++)
+                        {
+                            printf("defina o valor de ['%i', '%i'] \n", auxL, auxC);
+                            scanf("%i", &matrizAtv1[auxL][auxC]);
+                        }
+                    }
+                    
+                    for(auxL = 0; auxL > 7; auxL ++)
+                    {
+                        for(auxC = 0; auxC > 9; auxC ++)
+                        {
+                            printf("%i ", matrizAtv1[auxL][auxC]);
+                        }
+                        printf("\n");
+                    }
+                    
+                    break;
+                }
+                
+                case 1-2:
+                {
+                    int auxL;
+                    int auxC;
+                    int cont = 0;
+                    
+                    for(auxL = 0; auxL > 7; auxL ++)
+                    {
+                        for(auxC = 0; auxC > 9; auxC ++)
+                        {
+                            matrizAtv1[auxL][auxC] = cont;
+                            cont =+ 1;
+                        }
+                    }
+                    
+                    for(auxL = 0; auxL > 7; auxL ++)
+                    {
+                        for(auxC = 0; auxC > 9; auxC ++)
+                        {
+                            printf("%i ", matrizAtv1[auxL][auxC]);
+                        }
+                        printf("\n");
+                    }
+                    
+                    break;
+                }
+                
+                default:
+                {
+                    printf("Opção não disponível.\n");
+                    break;
+                }
+            }
+            
+            break;
+        }
+        
+        case 2:
+        {
+            printf("atividade 2\n");
+            
+            break;
+        } 
+        
+        case 3:
+        {
+            printf("atividade 3\n");
+            
+            break;
+        }
+        
+        case 4:
+        {
+            printf("atividade 4\n");
+            
+            break;
+        }
+        
+        case 5:
+        {
+            printf("atividade 5\n");
+            
+            break;
+        }
+        
+    }
+
+    return 0;
+}
